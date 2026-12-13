@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Arial,sans-serif">
+<defs><linearGradient id="light" x2="1" y2="1"><stop stop-color="#a8cfff"/><stop offset=".5" stop-color="#3b5180"/><stop offset="1" stop-color="#161b2a"/></linearGradient>
+<linearGradient id="fill" x2="0" y2="1"><stop stop-color="#3879ff"/><stop offset="1" stop-color="#3879ff" stop-opacity="0"/></linearGradient>
+<linearGradient id="mint" x2="1" y2="1"><stop stop-color="#78edda"/><stop offset="1" stop-color="#238a96"/></linearGradient>
+</defs>
+<g transform="translate(70 29)">
+<rect width="580" height="342" rx="13" fill="#f6f9ff" stroke="#8cbaff" stroke-width="2"/>
+<path fill="#172540" d="M0 13Q0 0 13 0H567Q580 0 580 13V40H0Z"/><g transform="translate(27 22)"><circle r="4.4" fill="#ff7f88"/><circle cx="15" r="4.4" fill="#ffcf6e"/><circle cx="30" r="4.4" fill="#5cddbd"/></g>
+<rect x="113" y="10" width="352" height="20" fill="#0c1832" rx="6"/><text x="251" y="24" fill="#dce9ff" font-size="11" font-weight="500">/ dashboard</text>
+<rect x="0" y="40" width="117" height="297" fill="#fff" rx="8"/><rect x="15" y="61" width="19" height="19" fill="#2255e8" rx="4"/><text x="41" y="76" fill="#101a34" font-size="16" font-weight="700">Store</text>
+<rect x="10" y="100" width="96" height="26" fill="#eaf0ff" rx="4"/>
+<rect x="18" y="109" width="9" height="9" fill="#2255e8" rx="2"/><text x="35" y="117" fill="#2255e8" font-size="10" font-weight="500">Overview</text>
+<rect x="18" y="140" width="9" height="9" fill="#b7c7e4" rx="2"/><text x="35" y="148" fill="#596483" font-size="10" font-weight="500">Products</text>
+<rect x="18" y="171" width="9" height="9" fill="#b7c7e4" rx="2"/><text x="35" y="179" fill="#596483" font-size="10" font-weight="500">Orders</text>
+<rect x="18" y="202" width="9" height="9" fill="#b7c7e4" rx="2"/><text x="35" y="210" fill="#596483" font-size="10" font-weight="500">Categories</text>
+<rect x="18" y="233" width="9" height="9" fill="#b7c7e4" rx="2"/><text x="35" y="241" fill="#596483" font-size="10" font-weight="500">Reports</text>
+<rect x="18" y="264" width="9" height="9" fill="#b7c7e4" rx="2"/><text x="35" y="272" fill="#596483" font-size="10" font-weight="500">Settings</text>
+<text x="139" y="79" fill="#101a34" font-size="20" font-weight="700">Dashboard</text><rect x="471" y="60" width="87" height="22" fill="#2255e8" rx="5"/><text x="487" y="75" fill="#fff" font-size="9" font-weight="600">+ Add product</text>
+<g transform="translate(140 98)"><rect x="0" y="0" width="131" height="58" fill="white" rx="8"/><text x="10" y="20" fill="#596483" font-size="10" font-weight="600">Total sales</text><text x="10" y="43" fill="#101a34" font-size="17" font-weight="700">$4,320</text><path d="M64 39l8-6 7 3 9-7 9 3 12-13 10 3" stroke="#376bff" fill="none" stroke-width="2.5"/></g>
+<g transform="translate(284 98)"><rect x="0" y="0" width="131" height="58" fill="white" rx="8"/><text x="10" y="20" fill="#596483" font-size="10" font-weight="600">Orders</text><text x="10" y="43" fill="#101a34" font-size="17" font-weight="700">128</text><path d="M64 39l8-6 7 3 9-7 9 3 12-13 10 3" stroke="#a276ef" fill="none" stroke-width="2.5"/></g>
+<g transform="translate(428 98)"><rect x="0" y="0" width="131" height="58" fill="white" rx="8"/><text x="10" y="20" fill="#596483" font-size="10" font-weight="600">Products</text><text x="10" y="43" fill="#101a34" font-size="17" font-weight="700">364</text><path d="M64 39l8-6 7 3 9-7 9 3 12-13 10 3" stroke="#24bbab" fill="none" stroke-width="2.5"/></g>
+<rect x="140" y="170" width="269" height="151" fill="#fff" rx="9"/><text x="153" y="193" fill="#101a34" font-size="12" font-weight="600">Sales overview</text>
+<rect x="155" y="214" width="236" height="1" fill="#e5eaff" rx="0"/>
+<rect x="155" y="240" width="236" height="1" fill="#e5eaff" rx="0"/>
+<rect x="155" y="266" width="236" height="1" fill="#e5eaff" rx="0"/>
+<rect x="155" y="292" width="236" height="1" fill="#e5eaff" rx="0"/>
+<path d="M155 290Q169 275 183 279T222 253T260 266T297 239T328 244T357 237T393 213V303H155" fill="url(#fill)" opacity=".45"/>
+<path d="M155 290Q169 275 183 279T222 253T260 266T297 239T328 244T357 237T393 213" fill="none" stroke="#3461f7" stroke-width="3"/>
+<rect x="420" y="170" width="138" height="151" fill="#fff" rx="9"/><text x="434" y="193" fill="#101a34" font-size="12" font-weight="600">Order status</text>
+<g transform="translate(489 254) rotate(-80)" fill="none" stroke-width="15"><circle r="39" stroke="#7d94ff"/><circle r="39" stroke="#2754e5" stroke-dasharray="139 110"/><circle r="39" stroke="#5cdccd" stroke-dasharray="52 200"/></g><text x="476" y="259" fill="#101a34" font-size="16" font-weight="700">128</text></g>
+</svg>

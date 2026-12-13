@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#050914" />
+    <title>Boeun Narong | Full-Stack Developer in Phnom Penh</title>
+    <meta
+      name="description"
+      content="Boeun Narong, full-stack developer in Phnom Penh, Cambodia. Explore my web, mobile and backend projects built with React, Laravel, Flutter and Spring Boot."
+    />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      as="image"
+      href="/core.webp"
+      imagesrcset="%BASE_URL%core-small.webp 760w, %BASE_URL%core.webp 1050w"
+      imagesizes="(max-width: 850px) 105vw, 51vw"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      as="font"
+      href="/node_modules/@fontsource-variable/space-grotesk/files/space-grotesk-latin-wght-normal.woff2"
+      crossorigin
+    />
+    <link rel="canonical" href="https://narong2006.github.io/narong-boeun/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Boeun Narong | Full-Stack Developer" />
+    <meta
+      property="og:description"
+      content="Building digital experiences in Phnom Penh, Cambodia. Explore my projects, technical skills and education."
+    />
+    <meta property="og:url" content="https://narong2006.github.io/narong-boeun/" />
+    <meta property="og:image" content="https://narong2006.github.io/narong-boeun/social.png" />
+    <meta property="og:image:alt" content="Boeun Narong, full-stack developer in Phnom Penh, Cambodia" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      try {
+        if (localStorage.getItem('bn-theme') === 'light') document.documentElement.dataset.theme = 'light'
+      } catch {}
+    </script>
+    <style>
+      body {
+        margin: 0;
+        background: #050914;
+      }
+      [data-theme='light'] body {
+        background: #f5f9ff;
+      }
+      #loader {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-content: center;
+        color: #38bdf8;
+        font:
+          700 36px Arial,
+          sans-serif;
+        letter-spacing: -3px;
+        animation: pulse 1s ease-in-out infinite alternate;
+      }
+      @keyframes pulse {
+        to {
+          opacity: 0.4;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #loader {
+          animation: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"><div id="loader" role="status" aria-label="Loading portfolio">BN.</div></div>
+    <noscript
+      >Enable JavaScript to explore Boeun Narong’s work. Email boeunnarong2006@gmail.com to get in
+      touch.</noscript
+    >
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
