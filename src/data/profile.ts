@@ -4,7 +4,7 @@ export const profile = {
   email: 'boeunnarong2006@gmail.com',
   phone: '+855 96 33 28 458',
   github: 'https://github.com/NaRong2006',
-  website: 'https://narong2006.github.io/narong-boeun/',
+  website: 'https://narong-boeun.vercel.app/',
   cv: import.meta.env.BASE_URL + 'Boeun-Narong-CV.pdf',
   roles: ['Full-Stack Developer', 'Web Developer', 'Mobile App Developer', 'Backend Developer'],
   intro:

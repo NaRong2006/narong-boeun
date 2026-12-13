@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://narong2006.github.io/narong-boeun/sitemap.xml
+Sitemap: https://narong-boeun.vercel.app/sitemap.xml
